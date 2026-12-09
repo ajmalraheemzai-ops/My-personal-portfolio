@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ajmal Admin</title><link rel="stylesheet" href="admin.css"></head><body>
+<header><strong>Ajmal Messages Admin</strong><a href="index.html">Contact page</a></header><main>
+<section id="loginBox" class="panel"><h1>Admin Login</h1><p>Sign in using the admin account you created in Supabase Authentication.</p>
+<form id="loginForm"><label>Email<input type="email" id="loginEmail" required autocomplete="username"></label><label>Password<input type="password" id="loginPassword" required autocomplete="current-password"></label><button>Sign in</button></form><p id="loginStatus" class="status"></p></section>
+<section id="dashboard" hidden><div class="heading"><h1>Messages</h1><button id="logoutBtn" class="secondary">Log out</button></div><p id="dashStatus" class="status"></p><div class="tablewrap"><table><thead><tr><th>State</th><th>Name</th><th>Email</th><th>Message</th><th>Date</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="admin.js"></script></body></html>

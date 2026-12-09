@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Send a message | Ajmal</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="contact-section"><section class="contact-card">
+<h1>Send a message</h1><span class="title-line"></span>
+<div id="notice" class="notice" role="status" aria-live="polite"></div>
+<form id="contactForm">
+<input type="text" id="name" name="name" placeholder="Name" aria-label="Name" maxlength="120" required>
+<input type="email" id="email" name="email" placeholder="Email" aria-label="Email" maxlength="254" required>
+<textarea id="message" name="message" placeholder="Message" aria-label="Message" maxlength="10000" required></textarea>
+<button id="sendBtn" type="submit">Send Message</button>
+</form>
+</section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script src="contact.js"></script>
+</body></html>
